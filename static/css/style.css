@@ -1,0 +1,30 @@
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+.conteiner-password{
+    background-color: yellow;
+    width: 200px;
+    height: 150px;
+ 
+}
+
+#nombre {
+    background-color: lightblue;
+    font-size: 30px;
+}
+
+h5 {
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    padding: 10px 20px 10px 20px;
+
+}
+
+.conteinerC > p {
+    color: red;
+}
